@@ -32,6 +32,15 @@ document.querySelectorAll(".location-link").forEach(link => {
   link.href = GOOGLE_MAPS_URL;
 });
 
+const agendaURL =
+  `https://www.trinks.com/sobrancelhas-sorocaba/framebusca?rwg_token=AFd1xnGE1g_wFfh0jgURRg_1bj4BZcHfTyuhiNDzAkKh7jJs0ow-O0qIjVGWtAFIvpJ5ilNdszZk93iY3CFI9fjO-uqGhaMKag%3D%3D&fbclid=PAVERFWAV7-3tleHRuA2FlbQIxMABwZG9mAmZkaWQWUTSyM3VyVsVZ06fZS-WfZhunnHiXwHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp50VIaH5j3ucFk4kD8mLUeU35PCwle8Cx7zhV-gYK3r3T3tPk3MkMnH4qXZL_aem_z0nvJSzj9RLwB3jBjO_yqg`;
+
+document.querySelectorAll(".agenda-link").forEach(link => {
+  link.href = agendaURL;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+});
+
 
 /* ==================================
    ANIMAÇÃO DE ENTRADA
